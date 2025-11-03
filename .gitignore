@@ -1,0 +1,4 @@
+*.class
+/lib/mysql-connector-j.jar
+.DS_Store
+/target
