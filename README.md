@@ -1,8 +1,8 @@
 # LibraryJDBCProject
 
 ## Overview
-A simple Java console-based Library Management System using JDBC and MySQL.
-This project supports adding, viewing, issuing, and returning books.
+ The Library Management System is a Java-based application that manages library operations such as adding new books, issuing books to students, returning books, and maintaining book records.
+It demonstrates the use of Java Database Connectivity (JDBC) to connect a Java program with a MySQL database for performing CRUD (Create, Read, Update, Delete) operations.
 
 ## Project Structure
 ```
@@ -16,11 +16,21 @@ LibraryJDBCProject/
 └── README.md
 ```
 
-## Requirements
+## Technologies used
 - Java JDK 8 or higher
 - MySQL Server
 - MySQL Connector/J (add the JDBC .jar to `lib/` or your classpath)
 
+##Features
+➕ Add new books to the library database
+📖 View all available books
+🧍 Add and manage student records
+📕 Issue and return books
+🔍 Search books by title or author
+🗑️ Delete or update book records
+🧾 View issued book history
+
+ 
 ## Database Setup
 Run the SQL file `database/librarydb.sql` in your MySQL server:
 ```sql
@@ -51,3 +61,4 @@ java LibraryManagement
 
 ## Author
 Aarti
+e-mail : aartisonawane603@gmail.com
